@@ -88,10 +88,10 @@ Everything profiled for Capy is published on APIs.io rather than in this reposit
 - [Capy Streams API](https://apis.io/apis/capy/capy-streams-api/) — The streams API from Capy — 3 operation(s) for streams.
 - [Capy Subagents API](https://apis.io/apis/capy/capy-subagents-api/) — The subagents API from Capy — 3 operation(s) for subagents.
 - [Capy Users API](https://apis.io/apis/capy/capy-users-api/) — The users API from Capy — 1 operation(s) for users.
-- [Capy Attachments API](https://apis.io/apis/capy/capy-attachments-api/) — The attachments API from Capy, for attachments.
-- [Capy Files API](https://apis.io/apis/capy/capy-files-api/) — The files API from Capy, for files.
-- [Capy Issues API](https://apis.io/apis/capy/capy-issues-api/) — The issues API from Capy, for issues.
-- [Capy Models API](https://apis.io/apis/capy/capy-models-api/) — The models API from Capy, for models.
+- [Capy Attachments API](https://apis.io/apis/capy/capy-attachments-api/) — The attachments API from Capy — 2 operation(s) for attachments.
+- [Capy Files API](https://apis.io/apis/capy/capy-files-api/) — The files API from Capy — 1 operation(s) for files.
+- [Capy Issues API](https://apis.io/apis/capy/capy-issues-api/) — The issues API from Capy — 14 operation(s) for issues.
+- [Capy Models API](https://apis.io/apis/capy/capy-models-api/) — The models API from Capy — 1 operation(s) for models.
 
 ### Published properties
 
