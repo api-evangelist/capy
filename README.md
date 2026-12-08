@@ -72,20 +72,26 @@ Capy is an AI software-engineering platform that orchestrates a fleet of cloud c
 
 Everything profiled for Capy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/capy/](https://apis.io/providers/capy/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (18)
 
 - [Capy Automations API](https://apis.io/apis/capy/capy-automations-api/) — The automations API from Capy — 3 operation(s) for automations.
-- [Capy Browser Snapshots API](https://apis.io/apis/capy/capy-browser-snapshots-api/) — The browser-snapshots API from Capy — 2 operation(s) for browser-snapshots.
-- [Capy Environment Variables API](https://apis.io/apis/capy/capy-environment-variables-api/) — The environment-variables API from Capy — 2 operation(s) for environment-variables.
-- [Capy Models API](https://apis.io/apis/capy/capy-models-api/) — The models API from Capy — 1 operation(s) for models.
 - [Capy Projects API](https://apis.io/apis/capy/capy-projects-api/) — The projects API from Capy — 2 operation(s) for projects.
-- [Capy Sessions API](https://apis.io/apis/capy/capy-sessions-api/) — The sessions API from Capy — 1 operation(s) for sessions.
-- [Capy Setup API](https://apis.io/apis/capy/capy-setup-api/) — The setup API from Capy — 1 operation(s) for setup.
-- [Capy Snapshots API](https://apis.io/apis/capy/capy-snapshots-api/) — The snapshots API from Capy — 1 operation(s) for snapshots.
-- [Capy Tags API](https://apis.io/apis/capy/capy-tags-api/) — The tags API from Capy — 2 operation(s) for tags.
 - [Capy Tasks API](https://apis.io/apis/capy/capy-tasks-api/) — The tasks API from Capy — 2 operation(s) for tasks.
 - [Capy Threads API](https://apis.io/apis/capy/capy-threads-api/) — The threads API from Capy — 8 operation(s) for threads.
 - [Capy Usage API](https://apis.io/apis/capy/capy-usage-api/) — The usage API from Capy — 1 operation(s) for usage.
+- [Capy Captains API](https://apis.io/apis/capy/capy-captains-api/) — The captains API from Capy — 4 operation(s) for captains.
+- [Capy Folders API](https://apis.io/apis/capy/capy-folders-api/) — The folders API from Capy — 4 operation(s) for folders.
+- [Capy Messages API](https://apis.io/apis/capy/capy-messages-api/) — The messages API from Capy — 6 operation(s) for messages.
+- [Capy Review Filters API](https://apis.io/apis/capy/capy-reviewfilters-api/) — The reviewFilters API from Capy — 4 operation(s) for reviewfilters.
+- [Capy Review Rules API](https://apis.io/apis/capy/capy-reviewrules-api/) — The reviewRules API from Capy — 2 operation(s) for reviewrules.
+- [Capy Reviews API](https://apis.io/apis/capy/capy-reviews-api/) — The reviews API from Capy — 8 operation(s) for reviews.
+- [Capy Streams API](https://apis.io/apis/capy/capy-streams-api/) — The streams API from Capy — 3 operation(s) for streams.
+- [Capy Subagents API](https://apis.io/apis/capy/capy-subagents-api/) — The subagents API from Capy — 3 operation(s) for subagents.
+- [Capy Users API](https://apis.io/apis/capy/capy-users-api/) — The users API from Capy — 1 operation(s) for users.
+- [Capy Attachments API](https://apis.io/apis/capy/capy-attachments-api/) — The attachments API from Capy, for attachments.
+- [Capy Files API](https://apis.io/apis/capy/capy-files-api/) — The files API from Capy, for files.
+- [Capy Issues API](https://apis.io/apis/capy/capy-issues-api/) — The issues API from Capy, for issues.
+- [Capy Models API](https://apis.io/apis/capy/capy-models-api/) — The models API from Capy, for models.
 
 ### Published properties
 
@@ -102,6 +108,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Capy Agentic Access](https://apis.io/agentic-access/capy/capy-agentic-access/)
+
+#### JSON Schema (59)
+
+The data models the API reads and writes.
+
+- [AdmitReceiptEncoded](https://apis.io/schemas/capy/capy-admit-receipt-encoded/)
+- [AutomationCreatedEncoded](https://apis.io/schemas/capy/capy-automation-created-encoded/)
+- [AutomationEncoded](https://apis.io/schemas/capy/capy-automation-encoded/)
+- [AutomationPageEncoded](https://apis.io/schemas/capy/capy-automation-page-encoded/)
+- [AutomationWebhookBatchEncoded](https://apis.io/schemas/capy/capy-automation-webhook-batch-encoded/)
+- [AutomationWebhookBatchPageEncoded](https://apis.io/schemas/capy/capy-automation-webhook-batch-page-encoded/)
+- [CancelMessageOutcomeEncoded](https://apis.io/schemas/capy/capy-cancel-message-outcome-encoded/)
+- [CaptainDigestEncoded](https://apis.io/schemas/capy/capy-captain-digest-encoded/)
+- [CaptainEncoded](https://apis.io/schemas/capy/capy-captain-encoded/)
+- [CaptainListEncoded](https://apis.io/schemas/capy/capy-captain-list-encoded/)
+- [ConfigureReviewRequest](https://apis.io/schemas/capy/capy-configure-review-request/)
+- [CreateAutomationRequest](https://apis.io/schemas/capy/capy-create-automation-request/)
+- [CreateCaptainRequest](https://apis.io/schemas/capy/capy-create-captain-request/)
+- [CreateReviewFilterRuleRequest](https://apis.io/schemas/capy/capy-create-review-filter-rule-request/)
+- [CreateReviewIgnorePathsRequest](https://apis.io/schemas/capy/capy-create-review-ignore-paths-request/)
+- [CreateReviewRuleRequest](https://apis.io/schemas/capy/capy-create-review-rule-request/)
+- [CreateThreadRequest](https://apis.io/schemas/capy/capy-create-thread-request/)
+- [CrewListEncoded](https://apis.io/schemas/capy/capy-crew-list-encoded/)
+- [DeleteEnvironmentVariablesRequest](https://apis.io/schemas/capy/capy-delete-environment-variables-request/)
+- [EnvironmentVariableListEncoded](https://apis.io/schemas/capy/capy-environment-variable-list-encoded/)
+- [FileThreadsRequest](https://apis.io/schemas/capy/capy-file-threads-request/)
+- [FileThreadsResultEncoded](https://apis.io/schemas/capy/capy-file-threads-result-encoded/)
+- [FolderListEncoded](https://apis.io/schemas/capy/capy-folder-list-encoded/)
+- [FolderThreadPage](https://apis.io/schemas/capy/capy-folder-thread-page/)
+- [MessagePageEncoded](https://apis.io/schemas/capy/capy-message-page-encoded/)
+- …and 34 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Capy Context](https://apis.io/jsonld/capy/capy-context/)
 
 #### Collections (12)
 
@@ -126,6 +169,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Capy Openapi Overlay](https://apis.io/overlays/capy/capy-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Capy API Rules](https://apis.io/rules/capy/capy-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -135,11 +184,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Capy Trust Center](https://apis.io/security/capy/capy-trust-center/)
 - [Capy Vulnerability Disclosure](https://apis.io/security/capy/capy-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Capy Plans Pricing](https://apis.io/plans/capy/capy-plans-pricing/)
+- [Capy Price Estimates](https://apis.io/plans/capy/capy-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Capy Finops](https://apis.io/finops/capy/capy-finops/)
 
 ## Where to find this API
 
@@ -152,6 +208,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://capy.ai/pricing)
 - [Sign up](https://capy.ai/sign-up)
 - [Support](https://docs.capy.ai/support)
+- [Changelog](https://capy.ai/changelog)
 - [Blog](https://capy.ai/blog)
 - [Security](https://capy.ai/security)
 - [Compliance](https://trust.capy.ai)
@@ -160,24 +217,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 47.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 10.5 |
+| Contract quality | 59.0 |
+| Contract governance | 31.8 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 84.2 |
+| Access clarity | 93.6 |
 
-**Agent readiness 37.2** — agent-ready
+**Agent readiness 38.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
@@ -196,6 +253,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
